@@ -1,0 +1,15 @@
+body{
+    background:#f4f4f4;
+    font-family:arial;
+}
+
+.container{
+    width:80%;
+    margin:0 auto;
+    
+}
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:10px;
+}
